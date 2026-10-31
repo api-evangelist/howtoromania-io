@@ -64,27 +64,59 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-HowToRomania provides a comprehensive Romanian public registry data API, offering access to company information, court cases, e‑Factura processing, and legislation. It serves AI agents and developers with REST and MCP endpoints, delivering structured JSON data for corporate due‑diligence, legal compliance, and financial analysis across Romania.
+HowToRomania provides a REST and MCP API delivering comprehensive data from Romanian public registries, including company lookup by CUI/VAT, financial statements, representatives, KYB risk reports, court case information, and e‑Factura validation, generation, parsing and PDF handling. The service also offers access to current legislation. Pricing is credit‑based with a free tier.
 
-**Areas:** Company · Data · Finance · Legal · AI
+**Areas:** Company · Romania · Public Registries · Finance · Legal · API
 
 ## howtoromania-io on APIs.io
 
 Everything profiled for howtoromania-io is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/howtoromania-io/](https://apis.io/providers/howtoromania-io/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (8)
 
-- [HowToRomania API](https://apis.io/apis/howtoromania-io/howtoromania-api/) — Data from Romanian public registries for AI agents.
+- [howtoromania-io BNR rates (free) API](https://apis.io/apis/howtoromania-io/howtoromania-io-bnr-rates-free-api/) — The BNR rates (free) API from howtoromania-io — 6 operation(s) for bnr rates (free).
+- [howtoromania-io Companies API](https://apis.io/apis/howtoromania-io/howtoromania-io-companies-api/) — The Companies API from howtoromania-io — 4 operation(s) for companies.
+- [howtoromania-io Courts API](https://apis.io/apis/howtoromania-io/howtoromania-io-courts-api/) — The Courts API from howtoromania-io — 2 operation(s) for courts.
+- [howtoromania-io E Factura API](https://apis.io/apis/howtoromania-io/howtoromania-io-e-factura-api/) — The e-Factura API from howtoromania-io — 4 operation(s) for e-factura.
+- [howtoromania-io Keys API](https://apis.io/apis/howtoromania-io/howtoromania-io-keys-api/) — The Keys API from howtoromania-io — 1 operation(s) for keys.
+- [howtoromania-io Legislation API](https://apis.io/apis/howtoromania-io/howtoromania-io-legislation-api/) — The Legislation API from howtoromania-io — 5 operation(s) for legislation.
+- [howtoromania-io Me API](https://apis.io/apis/howtoromania-io/howtoromania-io-me-api/) — The Me API from howtoromania-io — 1 operation(s) for me.
+- [howtoromania-io Pricing API](https://apis.io/apis/howtoromania-io/howtoromania-io-pricing-api/) — The Pricing API from howtoromania-io — 1 operation(s) for pricing.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Howtoromania Io Agentic Access](https://apis.io/agentic-access/howtoromania-io/howtoromania-io-agentic-access/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Howtoromania Io Openapi Overlay](https://apis.io/overlays/howtoromania-io/howtoromania-io-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [howtoromania-io API Rules](https://apis.io/rules/howtoromania-io/howtoromania-io-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Howtoromania Io Authentication](https://apis.io/security/howtoromania-io/howtoromania-io-authentication/)
 - [Howtoromania Io Domain Security](https://apis.io/security/howtoromania-io/howtoromania-io-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Howtoromania Io Scopes](https://apis.io/scopes/howtoromania-io/howtoromania-io-scopes/)
 
 #### Plans and pricing (1)
 
@@ -92,45 +124,52 @@ Published plans, tiers and prices.
 
 - [Howtoromania Io Plans Pricing](https://apis.io/plans/howtoromania-io/howtoromania-io-plans-pricing/)
 
+#### Rate limits (1)
+
+Published request limits.
+
+- [Howtoromania Io Rate Limits](https://apis.io/rate-limits/howtoromania-io/howtoromania-io-rate-limits/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://howtoromania.io/)
 - [Documentation](https://api.howtoromania.io/docs)
+- [Getting started](https://api.howtoromania.io/docs#quickstart)
 - [API reference](https://api.howtoromania.io/openapi.json)
-- [Pricing](https://api.howtoromania.io/v1/pricing)
+- [Pricing](https://howtoromania.io/#pricing)
 - [Terms of service](https://howtoromania.io/terms)
 - [Privacy policy](https://howtoromania.io/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 24.1** — emerging · rubric 0.25.0 · scored 2026-10-31
+**Kin Score 54.6** — strong · rubric 0.25.0 · scored 2026-10-30
 
 | Facet | Score |
 |---|---|
 | Discoverability | 65.0 |
-| Contract quality | 0.0 |
-| Contract governance | 16.4 |
-| Operational transparency | 0.0 |
-| Developer ergonomics | 16.7 |
+| Contract quality | 47.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 18.9 |
+| Developer ergonomics | 46.9 |
 | Access clarity | 60.0 |
 
-**Agent readiness 3.1** — human-only
+**Agent readiness 35.4** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | — |
-| Agentic Access | — |
+| Spec Presence | yes |
+| Agentic Access | unknown |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
-| Auth Clarity | — |
+| Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
-| Rate Limit Signal | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -140,9 +179,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | na |
+| Operation Distinctiveness | distinct |
 
-**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 34.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/howtoromania-io/](https://apis.io/providers/howtoromania-io/).
 
