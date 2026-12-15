@@ -66,24 +66,25 @@
 
 HowToRomania provides a comprehensive Romanian public registry data API, offering access to company information, court cases, e‑Factura processing, and legislation. It serves AI agents and developers with REST and MCP endpoints, delivering structured JSON data for corporate due‑diligence, legal compliance, and financial analysis across Romania. The service includes detailed company lookup by CUI/VAT, financial statements, representatives, risk reports, court case histories, and e‑Factura validation, generation, parsing, and PDF handling, all with transparent credit pricing.
 
-**Areas:** Company · Data · Finance · Legal · AI
+**Areas:** Company · Data · Finance · Legal · Artificial Intelligence
 
 ## HowToRomania on APIs.io
 
 Everything profiled for HowToRomania is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/howtoromania-io/](https://apis.io/providers/howtoromania-io/)** — or go straight to one of the APIs or properties below.
 
-### APIs (10)
+### APIs (11)
 
-- [HowToRomania Billing API](https://apis.io/apis/howtoromania-io/howtoromania-io-billing-api/) — The Billing API from HowToRomania — 1 operation(s) for billing.
-- [HowToRomania BNR rates (free) API](https://apis.io/apis/howtoromania-io/howtoromania-io-bnr-rates-free-api/) — The BNR rates (free) API from HowToRomania — 6 operation(s) for bnr rates (free).
-- [HowToRomania Companies API](https://apis.io/apis/howtoromania-io/howtoromania-io-companies-api/) — The Companies API from HowToRomania — 4 operation(s) for companies.
-- [HowToRomania Courts API](https://apis.io/apis/howtoromania-io/howtoromania-io-courts-api/) — The Courts API from HowToRomania — 2 operation(s) for courts.
-- [HowToRomania E Factura API](https://apis.io/apis/howtoromania-io/howtoromania-io-e-factura-api/) — The e-Factura API from HowToRomania — 4 operation(s) for e-factura.
-- [HowToRomania Keys API](https://apis.io/apis/howtoromania-io/howtoromania-io-keys-api/) — The Keys API from HowToRomania — 1 operation(s) for keys.
-- [HowToRomania Legislation API](https://apis.io/apis/howtoromania-io/howtoromania-io-legislation-api/) — The Legislation API from HowToRomania — 5 operation(s) for legislation.
-- [HowToRomania Me API](https://apis.io/apis/howtoromania-io/howtoromania-io-me-api/) — The Me API from HowToRomania — 1 operation(s) for me.
-- [HowToRomania Pricing API](https://apis.io/apis/howtoromania-io/howtoromania-io-pricing-api/) — The Pricing API from HowToRomania — 1 operation(s) for pricing.
-- [HowToRomania Validation API](https://apis.io/apis/howtoromania-io/howtoromania-io-validation-api/) — The Validation API from HowToRomania — 2 operation(s) for validation.
+- [HowToRomania Billing API](https://apis.io/apis/howtoromania-io/howtoromania-io-billing-api/) — The Billing API from HowToRomania, covering billing operations on the HowToRomania REST API at api.howtoromania.io.
+- [HowToRomania BNR rates (free) API](https://apis.io/apis/howtoromania-io/howtoromania-io-bnr-rates-free-api/) — The BNR rates (free) API from HowToRomania, covering bnr rates (free) operations on the HowToRomania REST API at api.howtoromania.io.
+- [HowToRomania Companies API](https://apis.io/apis/howtoromania-io/howtoromania-io-companies-api/) — The Companies API from HowToRomania, covering companies operations on the HowToRomania REST API at api.howtoromania.io.
+- [HowToRomania Courts API](https://apis.io/apis/howtoromania-io/howtoromania-io-courts-api/) — The Courts API from HowToRomania, covering courts operations on the HowToRomania REST API at api.howtoromania.io.
+- [HowToRomania E Factura API](https://apis.io/apis/howtoromania-io/howtoromania-io-e-factura-api/) — The e-Factura API from HowToRomania, covering e-factura operations on the HowToRomania REST API at api.howtoromania.io.
+- [HowToRomania Keys API](https://apis.io/apis/howtoromania-io/howtoromania-io-keys-api/) — The Keys API from HowToRomania, covering keys operations on the HowToRomania REST API at api.howtoromania.io.
+- [HowToRomania Legislation API](https://apis.io/apis/howtoromania-io/howtoromania-io-legislation-api/) — The Legislation API from HowToRomania, covering legislation operations on the HowToRomania REST API at api.howtoromania.io.
+- [HowToRomania Me API](https://apis.io/apis/howtoromania-io/howtoromania-io-me-api/) — The Me API from HowToRomania, covering me operations on the HowToRomania REST API at api.howtoromania.io.
+- [HowToRomania Pricing API](https://apis.io/apis/howtoromania-io/howtoromania-io-pricing-api/) — The Pricing API from HowToRomania, covering pricing operations on the HowToRomania REST API at api.howtoromania.io.
+- [HowToRomania Validation API](https://apis.io/apis/howtoromania-io/howtoromania-io-validation-api/) — The Validation API from HowToRomania, covering validation operations on the HowToRomania REST API at api.howtoromania.io.
+- [HowToRomania Base data (free) API](https://apis.io/apis/howtoromania-io/howtoromania-io-base-data-free-api/) — The free Base data API from HowToRomania: Romanian public holidays and SIRUTA place lookup (search, by code, and reverse lookup by coordinates).
 
 ### Published properties
 
@@ -152,28 +153,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://api.howtoromania.io/docs)
 - [API reference](https://api.howtoromania.io/openapi.json)
 - [Pricing](https://api.howtoromania.io/v1/pricing)
+- [Sign up](https://api.howtoromania.io/signup)
 - [Terms of service](https://howtoromania.io/terms)
 - [Privacy policy](https://howtoromania.io/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 52.0** — developing · rubric 0.27.0 · scored 2026-11-13
+**Kin Score 49.7** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 65.0 |
-| Contract quality | 51.2 |
-| Contract governance | 79.1 |
-| Operational transparency | 18.9 |
+| Discoverability | 80.0 |
+| Contract quality | 61.8 |
+| Contract governance | 22.0 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 35.0 |
-| Access clarity | 60.0 |
+| Access clarity | 66.0 |
 
-**Agent readiness 40.4** — agent-ready (gated down from agent-native)
+**Agent readiness 38.1** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
@@ -183,7 +185,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | unknown |
-| Well Known Catalog | — |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -194,8 +196,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 31.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 26.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/howtoromania-io/](https://apis.io/providers/howtoromania-io/).
 
